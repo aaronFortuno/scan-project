@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.gnu.org)",
+      "WebSearch",
+      "WebFetch(domain:gist.github.com)",
+      "Bash(curl:*)"
+    ]
+  }
+}
